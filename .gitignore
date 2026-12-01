@@ -1,0 +1,23 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local primary-source scrape cache & raw session files (do not commit copyrighted articles/originals or screenshots)
+research/originals/
+research/substack_originals/
+research/articles/
+research/*.png
+research/*.json
+research/*.py
+
+# Local raw test artifacts & intermediate files (compressed showcase outputs live in assets/)
+tests/
